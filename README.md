@@ -1,0 +1,3 @@
+- cd C:\Users\Marya Batubara\AppData\Local\Android\Sdk\emulator
+- .\emulator.exe -list-avds
+- .\emulator.exe -avd API_Phone_34 -gpu swiftshader_indirect -feature -Vulkan
